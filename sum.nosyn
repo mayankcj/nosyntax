@@ -1,0 +1,4 @@
+define sum - takes parameters (a and b):
+    write in the terminal a + b
+
+sum 4, 5
